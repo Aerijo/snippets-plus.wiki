@@ -24,13 +24,13 @@ Suppose you write a lot of for-loops in JavaScript. You might want to define the
     """
 ```
 
-Now inside of a JS file you can type `loop` and press <kbd>tab</kbd> to delete `loop` and replace it with the following
+Now inside of a JS file you can type `loop` and press <kbd>tab</kbd> to delete `loop` and have it replaced with the following
 ```
 for (let i = 0; i < ; i++) {
   
 }
 ```
-Additionally, each `i` will be selected so you can rename the loop variable just by typing. When you have picked a name, pressing <kbd>tab</kbd> again will cycle the cursor(s) to the next tab stop(s), in this case the `$2` after the `<` inside the loop condition. Once you've finished the loop condition, pressing <kbd>tab</kbd> one last time will move the cursor to the first line inside the for loop, already indented appropriately, and the snippet expansion mode will end.
+Each `i` will be selected so you can rename the loop variable just by typing. When you have picked a name, pressing <kbd>tab</kbd> again will cycle the cursor(s) to the next tab stop(s), in this case the `$2` after the `<` inside the loop condition. Once you've finished the loop condition, pressing <kbd>tab</kbd> one last time will move the cursor to the first line inside the for loop, already indented appropriately, and the snippet expansion mode will end.
 
 You can do much more with snippets, see the syntax and other guides for a much more in depth description.
 
