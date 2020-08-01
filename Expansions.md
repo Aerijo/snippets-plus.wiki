@@ -36,8 +36,9 @@ The complex cases are (at least)
 
 Right now the behaviour is as above, and defers to the Atom Marker implementation in uncovered cases.
 
-The goal with whatever behaviour is settled on is for the tab stop 'hierarchy' to remain consistent with how it was originally. For example, if you had `$1$2$3` and started typing on `$2`, then 
-- `$2` would grow with the text
+The goal with whatever behaviour is settled on is for the tab stop 'hierarchy' to remain consistent with how it was originally. For example, if you had `$1${2:$4}$3` and started typing on `$4`, then 
+- `$4` would grow with the text
+- `$2` would grow to contain `$4`
 - the end of `$1` would never be greater than the start of `$2` and 
 - the start of `$3` would never be less than the end of `$2`.
 
